@@ -1,0 +1,21 @@
+# PHP / local runtime
+*.log
+.env
+.env.*
+!.env.example
+
+# Database — contains patient/report data
+database.sqlite
+database.sqlite-*
+*.sqlite
+*.sqlite3
+
+# Uploaded medical reports / patient files
+uploads/*
+!uploads/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

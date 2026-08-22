@@ -1,0 +1,1 @@
+</div><footer class="admin-footer">Naz Medical Center · Medical Report Management System</footer></main></div></body></html>
